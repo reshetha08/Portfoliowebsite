@@ -1,0 +1,93 @@
+.section {
+  padding: 80px 0;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.sectionTitle {
+  font-size: 2.5em;
+  font-weight: 700;
+  margin-bottom: 60px;
+  color: var(--white);
+  position: relative;
+  display: inline-block;
+}
+
+.sectionTitle i {
+  margin-right: 15px;
+  color: var(--accent-color);
+}
+
+.gridLayout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  text-align: left;
+}
+
+.card {
+  background-color: var(--white);
+  padding: 30px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  border-top: 4px solid var(--accent-color);
+  color: var(--primary-dark);
+}
+
+.card h3 {
+  font-size: 1.4em;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 1.1em;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 15px;
+}
+
+.card p, .card ul {
+  margin-bottom: 8px;
+  color: #555;
+}
+
+.card ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.card li {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 6px;
+  color: #555;
+}
+
+.card li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  top: -3px;
+  color: var(--accent-color);
+  font-size: 1.5em;
+  line-height: 1;
+}
+
+.location {
+  margin-top: 10px;
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .gridLayout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}

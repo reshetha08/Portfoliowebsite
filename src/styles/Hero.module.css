@@ -1,0 +1,96 @@
+.heroSection {
+  background-color: var(--primary-dark);
+  color: var(--white);
+  padding: 100px 0;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.name {
+  font-size: 3.2em;
+  font-weight: 700;
+  margin-bottom: 8px;
+  letter-spacing: 1px;
+}
+
+.role {
+  font-size: 1.3em;
+  font-weight: 400;
+  margin-bottom: 25px;
+  color: var(--accent-color);
+}
+
+.summaryText {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  font-size: 1.05em;
+  line-height: 1.7;
+  opacity: 0.9;
+}
+
+.contactLinks {
+  margin-top: 30px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  padding: 12px 28px;
+  border-radius: var(--border-radius);
+  font-weight: 600;
+  margin: 0 10px;
+  transition: all 0.3s ease;
+  font-size: 1em;
+}
+
+.btn i {
+  margin-right: 8px;
+}
+
+.primaryBtn {
+  background-color: var(--accent-color);
+  color: var(--white);
+}
+
+.primaryBtn:hover {
+  background-color: #2980b9;
+  border-color: #2980b9;
+  transform: translateY(-2px);
+}
+
+.secondaryBtn {
+  background-color: transparent;
+  color: var(--white);
+  border: 2px solid var(--white);
+}
+
+.secondaryBtn:hover {
+  background-color: var(--white);
+  color: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+/* Responsive breakpoints */
+@media (max-width: 768px) {
+  .name {
+    font-size: 2.5em;
+  }
+  .role {
+    font-size: 1.1em;
+  }
+  .summaryText {
+    font-size: 1em;
+  }
+  .btn {
+    display: block;
+    margin: 15px auto;
+    width: fit-content;
+  }
+}
